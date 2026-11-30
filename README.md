@@ -6,6 +6,17 @@ A modern web application for discovering, rating, and reviewing movies, TV shows
 
 > **Live Demo:** https://rate-it-iota.vercel.app
 
+## Screenshots
+
+### Home & Global Discovery
+![RateIt Home Page](docs/screenshots/home.png)
+
+### Catalog & Inline Filters
+![RateIt Games Catalog](docs/screenshots/catalog.png)
+
+### Detail View & Rating Distribution
+![RateIt Detail Page](docs/screenshots/detail.png)
+
 ## Key Features
 
 - **6 Content Categories:** Movies, TV Shows, Episodes (grouped by season with per-season average ratings), Music, Games, and Books.
