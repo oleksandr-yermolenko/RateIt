@@ -1,8 +1,10 @@
 # RateIt
 
+[![CI](https://github.com/oleksandr-yermolenko/RateIt/actions/workflows/ci.yml/badge.svg)](https://github.com/oleksandr-yermolenko/RateIt/actions/workflows/ci.yml)
+
 A modern web application for discovering, rating, and reviewing movies, TV shows (including individual episodes), music, video games, and books.
 
-> **Live Demo:** _(add your Vercel deployment URL here)_
+> **Live Demo:** https://rate-it-iota.vercel.app
 
 ## Key Features
 
