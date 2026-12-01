@@ -7,6 +7,6 @@
     { "source": "/update-user-profile", "destination": "https://contentplatform.runasp.net/update-user-profile" },
     { "source": "/admin-test", "destination": "https://contentplatform.runasp.net/admin-test" },
     { "source": "/get-user-achievements", "destination": "https://contentplatform.runasp.net/get-user-achievements" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!_vercel/).*)", "destination": "/index.html" }
   ]
 }

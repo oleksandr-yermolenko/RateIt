@@ -1,4 +1,5 @@
 import { RouterProvider } from "react-router";
+import { Analytics } from "@vercel/analytics/react";
 import { router } from "./routes";
 import { LanguageProvider } from "./context/LanguageContext";
 import { AuthProvider } from "./context/AuthContext";
@@ -14,6 +15,7 @@ export default function App() {
           <BookmarksProvider>
             <RouterProvider router={router} />
             <Toaster />
+            <Analytics />
           </BookmarksProvider>
         </AuthProvider>
       </ErrorBoundary>
